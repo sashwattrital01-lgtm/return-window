@@ -1,0 +1,44 @@
+{
+  "description": "Descriptive statistics on observed adjusted closes and close-to-close returns; no imputation.",
+  "symbols": [
+    {
+      "annualized_return_volatility": 0.2858856167641026,
+      "daily_return_max": 0.15328871724719306,
+      "daily_return_mean": 0.0010458309036166184,
+      "daily_return_min": -0.12864693845766284,
+      "daily_return_std": 0.018009101080193657,
+      "first_adjusted_close": 24.1533985138,
+      "first_date": "2015-01-02",
+      "last_adjusted_close": 345.6700134277,
+      "last_date": "2026-12-24",
+      "observations": 3013,
+      "symbol": "AAPL"
+    },
+    {
+      "annualized_return_volatility": 0.27694173508101033,
+      "daily_return_max": 0.1550673794698041,
+      "daily_return_mean": 0.0009715384238038689,
+      "daily_return_min": -0.1473902458303178,
+      "daily_return_std": 0.01744568949235918,
+      "first_adjusted_close": 39.5308265686,
+      "first_date": "2015-01-02",
+      "last_adjusted_close": 466.6300048828,
+      "last_date": "2026-12-24",
+      "observations": 3013,
+      "symbol": "MSFT"
+    },
+    {
+      "annualized_return_volatility": 0.17646762881582229,
+      "daily_return_max": 0.10501957282464813,
+      "daily_return_mean": 0.0005529993285176422,
+      "daily_return_min": -0.10942384870425625,
+      "daily_return_std": 0.011116415721426697,
+      "first_adjusted_close": 168.7174835205,
+      "first_date": "2015-01-02",
+      "last_adjusted_close": 740.2299804688,
+      "last_date": "2026-12-24",
+      "observations": 3013,
+      "symbol": "SPY"
+    }
+  ]
+}
