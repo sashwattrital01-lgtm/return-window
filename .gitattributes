@@ -1,0 +1,3 @@
+# The manifest records the original bytes produced by the snapshot builder.
+# Keep them unchanged when Git stages files or checks them out on other systems.
+data/** -text whitespace=cr-at-eol
