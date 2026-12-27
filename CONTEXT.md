@@ -39,3 +39,7 @@ The design is approved. The analytical branch owns the next entry.
 - **Rebuild:** `uv sync --python 3.11`; offline `uv run --locked python -m engine.build`; refresh with `uv run --locked python -m engine.build --refresh`. The refresh path uses request timeouts, three attempts with backoff, response validation, atomic raw-cache writes, and validated cached-response recovery.
 - **Verification:** `uv run --locked pytest -q` — **7 passed**; `uv run --locked ruff check .` — passed; `uv run --locked ruff format --check .` — passed. `engine.catalog()` and `engine.analyze({})` were exercised and serialized with `allow_nan=False`.
 - **Limitations:** Fixed liquid-symbol selection creates survivorship/selection bias. Daily close-only evidence omits spreads, market impact, intraday fills, borrow availability/cost, financing, taxes, and capacity; short returns are symmetric. Yahoo terms apply; read `docs/methods.md`. No UI, service integration, recommendation, or publication work is included.
+
+## Service integration
+
+Verified cb033db with the FastAPI service on 27 December 2026. The 20 Python tests passed, including evidence checks against the installed engine. The service normalizes query inputs and tags each response with an identifier derived from the inputs and the result. CSV and PDF export routes share the same identifier. Run uv run --locked python -m pytest -q to verify the integration.
